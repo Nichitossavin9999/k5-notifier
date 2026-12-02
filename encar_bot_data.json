@@ -40,5 +40,5 @@
     "43251404"
   ],
   "last_update_id": 746982580,
-  "working_proxy": "http://180.34.95.17:8080"
+  "working_proxy": "socks5://219.79.192.18:5001"
 }
